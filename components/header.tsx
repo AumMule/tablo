@@ -21,7 +21,7 @@ export default function Header({ isDark, onToggleTheme, onSidebarToggle, sidebar
           {sidebarOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
         <div>
-          <h1 className="text-xl md:text-2xl font-bold text-foreground">Data Table Manager</h1>
+          <h1 className="text-xl md:text-2xl font-bold text-foreground">Tablo</h1>
           <p className="text-xs md:text-sm text-muted-foreground hidden md:block">
             Manage and analyze your data efficiently
           </p>
